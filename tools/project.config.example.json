@@ -1,0 +1,12 @@
+{
+  "description": "买一送一 · 水果小铺",
+  "compileType": "game",
+  "appid": "touristappid",
+  "projectname": "buy-one-get-one",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": true,
+    "enhance": true
+  }
+}

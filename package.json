@@ -1,0 +1,12 @@
+{
+  "name": "buy-one-get-one",
+  "description": "买一送一 · 竖屏微信益智小游戏",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "setup": "node tools/setup.cjs",
+    "sounds": "node tools/sounds.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "build": "npm run setup && npm test"
+  }
+}

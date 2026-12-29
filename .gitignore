@@ -1,0 +1,13 @@
+# 微信开发者工具写入的本机 AppID 和个人设置
+/wechatgame/project.config.json
+/wechatgame/project.private.config.json
+
+# 依赖、检查结果和本地打包产物
+node_modules/
+/.qa/
+/coverage/
+/dist/
+/*.zip
+*.log
+.DS_Store
+Thumbs.db
